@@ -20,3 +20,9 @@ dotnet run --project .\src\Raytha.Web --configuration "Debug without JS"
 //release mode
 dotnet run --project .\src\Raytha.Web --configuration "Release"
 ```
+
+**Docker commands**
+```
+//build docker image from parent directory
+docker build -t raytha .
+```
